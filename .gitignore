@@ -1,0 +1,19 @@
+# Dépendances
+node_modules/
+
+# Données personnelles : la base reste sur ton ordinateur, jamais sur GitHub
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+coverage/
