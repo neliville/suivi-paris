@@ -1,0 +1,127 @@
+{
+  "source": "Captures de l'historique Betclic du 13 au 19/12/2026, transcrites à la main le 19/12/2026",
+  "note": "Les 8 tickets dépliés ont leurs sélections ; les 18 autres n'ont que le total (captures repliées). Les champs null n'étaient pas lisibles.",
+  "tickets": [
+    { "ref": "6b1ebe4015d971f66fcf590f", "placed_at": "2026-12-13T16:48", "legs_count": 12, "odds": 135.01, "stake": 1.0, "is_freebet": true, "status": "lost", "payout": 0 },
+    { "ref": "6b1ec3fdcf0d1f42c7e41639", "placed_at": "2026-12-13T17:12", "legs_count": 9, "odds": 37.16, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b1ec549a15971d7e48e7f3e", "placed_at": "2026-12-13T17:18", "legs_count": 5, "odds": 7.3, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b1ef1bfcf0d1f42c7e6f3d3", "placed_at": "2026-12-13T20:27", "legs_count": 4, "odds": 7.15, "stake": 1.58, "status": "won", "payout": 11.3 },
+    { "ref": "6b20380fafe23596be702e58", "placed_at": "2026-12-14T19:40", "legs_count": 5, "odds": 8.18, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b2038d9700ebbd6d70dbf22", "placed_at": "2026-12-14T19:43", "legs_count": 5, "odds": 10.28, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": null, "placed_at": null, "legs_count": 4, "odds": 4.48, "stake": 1.5, "status": "lost", "payout": 0, "notes": "Référence et date coupées sur la capture (probablement le 14/12)." },
+    { "ref": "6b216e80693ecf0dbfb98dad", "placed_at": "2026-12-15T17:44", "legs_count": 6, "odds": 6.67, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b216f28693ecf0dbfb9928f", "placed_at": "2026-12-15T17:47", "legs_count": 6, "odds": 6.29, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b217096b135e74abc15bb30", "placed_at": "2026-12-15T17:53", "legs_count": 6, "odds": 3.35, "stake": 1.5, "status": "won", "payout": 5.03 },
+    { "ref": "6b2171b5c3a15a3fee66ce18", "placed_at": "2026-12-15T17:58", "legs_count": 5, "odds": 5.59, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b22d8a5babf965d871a4a64", "placed_at": "2026-12-16T19:29", "legs_count": 6, "odds": 10.01, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b22db1ad33232c731e38037", "placed_at": "2026-12-16T19:40", "legs_count": 7, "odds": 25.39, "stake": 1.33, "status": "lost", "payout": 0 },
+    {
+      "ref": "6b24192196aa3611a9b139f0", "placed_at": "2026-12-17T18:17", "legs_count": 6, "odds": 6.27, "stake": 1.5, "status": "lost", "payout": 0,
+      "selections": [
+        { "event_at": "2026-12-17T20:00", "home": "Wisla Plock", "away": "Lech Poznan", "market": "dc_btts", "label": "Lech Poznan / Nul & Oui", "odds": 1.99, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-17T20:00", "home": "Uniao De Leiria", "away": "FC Porto", "market": "dc_goals", "label": "FC Porto / Nul & + de 1,5", "odds": 1.23, "result": "won", "score": "0-2" },
+        { "event_at": "2026-12-17T21:00", "home": "La Gantoise", "away": "Brann-Bergen", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.45, "result": "lost", "score": "2-0" },
+        { "event_at": "2026-12-17T21:00", "home": "CSKA Sofia", "away": "FC Thun", "market": "dc_goals", "label": "CSKA Sofia / Nul & + de 1,5", "odds": 1.25, "result": "won", "score": "4-1" },
+        { "event_at": "2026-12-17T21:00", "home": "CS Universitatea Craiova", "away": "Copenhague", "market": "over_goals", "label": "+ de 1,5", "odds": 1.25, "result": "won", "score": "0-3" },
+        { "event_at": "2026-12-17T21:00", "home": "Lugano", "away": "Sint-Truidense VV", "market": "over_goals", "label": "+ de 1,5", "odds": 1.13, "result": "won", "score": "2-0" }
+      ]
+    },
+    { "ref": "6b241b8499f2a039e1c7963f", "placed_at": "2026-12-17T18:27", "legs_count": 10, "odds": 9.5, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": null, "placed_at": "2026-12-17T20:35", "legs_count": 5, "odds": 7.27, "stake": 1.5, "status": "lost", "payout": 0, "notes": "Référence partiellement coupée sur la capture." },
+    { "ref": "6b243e427cf4f0d532c93a96", "placed_at": "2026-12-17T20:55", "legs_count": 5, "odds": 5.58, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b243f237cf4f0d532c94d02", "placed_at": "2026-12-17T20:59", "legs_count": 3, "odds": 4.0, "stake": 1.5, "status": "lost", "payout": 0 },
+    { "ref": "6b244dc0d33232c731ef9bc0", "placed_at": "2026-12-17T22:01", "legs_count": 4, "odds": 3.69, "stake": 5.0, "status": "lost", "payout": 0 },
+    {
+      "ref": "6b2582089861429bbfc07d9b", "placed_at": "2026-12-18T19:57", "legs_count": 6, "odds": 9.33, "stake": 1.5, "status": "lost", "payout": 0,
+      "selections": [
+        { "event_at": "2026-12-18T20:00", "home": "Telstar", "away": "Willem II", "market": "dc_btts", "label": "Telstar / Nul & Oui", "odds": 2.04, "result": "lost", "score": "2-0" },
+        { "event_at": "2026-12-18T20:30", "competition": "Bundesliga", "home": "Bayern Munich", "away": "Werder Brême", "market": "dc_goals", "label": "Bayern Munich / Nul & + de 2,5", "odds": 1.22, "result": "lost", "score": "2-0" },
+        { "event_at": "2026-12-18T20:45", "competition": "Serie A", "home": "Lecce", "away": "Inter Milan", "market": "dc_btts", "label": "Inter Milan / Nul & Oui", "odds": 2.14, "result": "won", "score": "1-5" },
+        { "event_at": "2026-12-18T20:45", "home": "Cardiff Met University", "away": "Connah's Quay", "market": "over_goals", "label": "+ de 1,5", "odds": 1.21, "result": "won", "score": "2-3" },
+        { "event_at": "2026-12-18T20:45", "home": "Flint Town United", "away": "Trefelin FC", "market": "dc_goals", "label": "Flint Town United ou Nul + de 1,5 (MyCombi)", "odds": 1.14, "is_bet_builder": true, "result": "won", "score": "3-1" },
+        { "event_at": "2026-12-18T20:45", "home": "Penybont", "away": "Holywell Town", "market": "result_goals", "label": "Penybont + de 2,5 (MyCombi)", "odds": 1.27, "is_bet_builder": true, "result": "won", "score": "3-2" }
+      ]
+    },
+    {
+      "ref": "6b258274d33232c731f86a3c", "placed_at": "2026-12-18T19:59", "legs_count": 8, "odds": 9.13, "stake": 1.5, "status": "lost", "payout": 0,
+      "selections": [
+        { "event_at": "2026-12-18T20:00", "home": "Telstar", "away": "Willem II", "market": "over_goals", "label": "+ de 1,5", "odds": 1.16, "result": "won", "score": "2-0" },
+        { "event_at": "2026-12-18T20:30", "competition": "Bundesliga", "home": "Bayern Munich", "away": "Werder Brême", "market": "dc_goals", "label": "Bayern Munich / Nul & + de 2,5", "odds": 1.22, "result": "lost", "score": "2-0" },
+        { "event_at": "2026-12-18T20:45", "competition": "Serie A", "home": "Lecce", "away": "Inter Milan", "market": "dc_btts", "label": "Inter Milan / Nul & Oui", "odds": 2.13, "result": "won", "score": "1-5" },
+        { "event_at": "2026-12-18T20:45", "home": "Cardiff Met University", "away": "Connah's Quay", "market": "over_goals", "label": "+ de 1,5", "odds": 1.21, "result": "won", "score": "2-3" },
+        { "event_at": "2026-12-18T20:45", "home": "FC Versailles", "away": "FC Nantes", "market": "over_goals", "label": "+ de 1,5", "odds": 1.29, "result": "won", "score": "3-0" },
+        { "event_at": "2026-12-18T20:45", "home": "Clermont", "away": "Red Star FC", "market": "over_goals", "label": "+ de 1,5", "odds": 1.34, "result": "won", "score": "6-1" },
+        { "event_at": "2026-12-18T20:45", "home": "Flint Town United", "away": "Trefelin FC", "market": "dc_goals", "label": "Flint Town United ou Nul + de 1,5 (MyCombi)", "odds": 1.14, "is_bet_builder": true, "result": "won", "score": "3-1" },
+        { "event_at": "2026-12-18T20:45", "home": "Penybont", "away": "Holywell Town", "market": "result_goals", "label": "Penybont + de 2,5 (MyCombi)", "odds": 1.27, "is_bet_builder": true, "result": "won", "score": "3-2" }
+      ]
+    },
+    {
+      "ref": null, "placed_at": "2026-12-18", "legs_count": 4, "odds": 3.14, "boosted_odds": 3.18, "stake": 1.5, "status": "won", "payout": 4.77,
+      "notes": "Multiboost. Référence et heure de placement non visibles sur la capture.",
+      "selections": [
+        { "event_at": "2026-12-18T20:00", "home": "Telstar", "away": "Willem II", "market": "halftime_goals", "label": "1re mi-temps : + de 0,5", "odds": 1.17, "result": "won", "score": "2-0" },
+        { "event_at": "2026-12-18T20:00", "home": "Espérance Sportive de Tunis", "away": "Petro Luanda", "market": "over_goals", "label": "+ de 1,5 (boostée de 1,38)", "odds": 1.39, "result": "won", "score": "4-3" },
+        { "event_at": "2026-12-18T20:45", "home": "US Oberlauterbach-Eberbach", "away": "Strasbourg", "market": "halftime_goals", "label": "1re mi-temps : + de 2,5 (boostée de 1,72)", "odds": 1.73, "result": "won", "score": "0-8" },
+        { "event_at": "2026-12-18T20:45", "competition": "Serie A", "home": "Lecce", "away": "Inter Milan", "market": "over_goals", "label": "+ de 1,5", "odds": 1.13, "result": "won", "score": "1-5" }
+      ]
+    },
+    {
+      "ref": "6b26542d4b374418ef7a8649", "placed_at": "2026-12-19T10:53", "legs_count": 17, "odds": 107.46, "stake": 1.77, "status": "lost", "payout": 0,
+      "selections": [
+        { "event_at": "2026-12-19T11:00", "home": "Araz-Naxçivan PFK", "away": "Shamakhi FK", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.63, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T11:30", "home": "Konyaspor", "away": "Eyupspor", "market": "dc_goals", "label": "Konyaspor / Nul & + de 1,5", "odds": 1.27, "result": "lost", "score": "1-0" },
+        { "event_at": "2026-12-19T13:00", "home": "FC St. Pauli", "away": "Hertha Berlin", "market": "over_goals", "label": "+ de 2,5", "odds": 1.41, "result": "won", "score": "1-4" },
+        { "event_at": "2026-12-19T13:00", "home": "Wolfsburg", "away": "Arminia Bielefeld", "market": "over_goals", "label": "+ de 1,5", "odds": 1.17, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T13:00", "home": "Karlsruhe", "away": "Dynamo Dresde", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.4, "result": "won", "score": "3-4" },
+        { "event_at": "2026-12-19T13:30", "home": "Birmingham", "away": "West Ham", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.61, "result": "lost", "score": "0-2" },
+        { "event_at": "2026-12-19T13:30", "competition": "Premier League", "home": "Brentford", "away": "Newcastle", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.49, "result": "won", "score": "1-4" },
+        { "event_at": "2026-12-19T13:30", "home": "Swansea", "away": "Preston North End", "market": "dc_goals", "label": "Swansea / Nul & + de 1,5", "odds": 1.29, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T14:00", "competition": "La Liga", "home": "Séville", "away": "Racing Santander", "market": "over_goals", "label": "+ de 1,5", "odds": 1.1, "result": "won", "score": "4-0" },
+        { "event_at": "2026-12-19T14:00", "home": "Istanbul Basaksehir", "away": "BB Erzurumspor", "market": "dc_goals", "label": "Istanbul Basaksehir ou Nul + de 1,5 (MyCombi)", "odds": 1.26, "is_bet_builder": true, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T14:00", "home": "Hapoel Tel-Aviv", "away": "Hapoel Haifa", "market": "dc_goals", "label": "Hapoel Tel-Aviv ou Nul + de 1,5 (MyCombi)", "odds": 1.26, "is_bet_builder": true, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T15:30", "competition": "Bundesliga", "home": "Bayer Leverkusen", "away": "Eintracht Francfort", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.34, "result": "won", "score": "4-1" },
+        { "event_at": "2026-12-19T15:30", "competition": "Bundesliga", "home": "Elversberg", "away": "Hamburger SV", "market": "dc_goals", "label": "Elversberg ou Nul + de 1,5 (MyCombi)", "odds": 1.34, "is_bet_builder": true, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T16:00", "home": "Dundee United", "away": "Kilmarnock", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.39, "result": "lost", "score": "1-0" },
+        { "event_at": "2026-12-19T16:00", "home": "Hibernian", "away": "St Johnstone", "market": "over_goals", "label": "+ de 1,5", "odds": 1.15, "result": "won", "score": "2-2" },
+        { "event_at": "2026-12-19T16:00", "home": "Crusaders", "away": "Glentoran", "market": "over_goals", "label": "+ de 1,5", "odds": 1.15, "result": "won", "score": "2-0" },
+        { "event_at": "2026-12-19T17:00", "home": "Galatasaray", "away": "Alanyaspor", "market": "result_goals", "label": "Galatasaray + de 1,5 buts Galatasaray (MyCombi)", "odds": 1.26, "is_bet_builder": true, "result": "pending", "score": null }
+      ]
+    },
+    {
+      "ref": "6b26551fc5a95749c7a288ea", "placed_at": "2026-12-19T10:57", "legs_count": 4, "odds": 4.0, "stake": 1.5, "status": "lost", "payout": 0,
+      "selections": [
+        { "event_at": "2026-12-19T11:00", "home": "Araz-Naxçivan PFK", "away": "Shamakhi FK", "market": "dc_btts", "label": "Shamakhi FK / Nul & Oui", "odds": 2.3, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T12:30", "home": "Rudes", "away": "HNK Gorica", "market": "dc_goals", "label": "Rudes / Nul & - de 4,5", "odds": 1.4, "result": "lost", "score": "1-2" },
+        { "event_at": "2026-12-19T13:00", "home": "Karlsruhe", "away": "Dynamo Dresde", "market": "over_goals", "label": "+ de 1,5", "odds": 1.1, "result": "won", "score": "3-4" },
+        { "event_at": "2026-12-19T13:30", "competition": "Premier League", "home": "Brentford", "away": "Newcastle", "market": "over_goals", "label": "+ de 1,5", "odds": 1.13, "result": "won", "score": "1-4" }
+      ]
+    },
+    {
+      "ref": null, "placed_at": "2026-12-19", "legs_count": 4, "odds": 2.3, "stake": 5.0, "status": "won", "payout": 11.5,
+      "notes": "Référence et heure de placement non visibles sur la capture.",
+      "selections": [
+        { "event_at": "2026-12-19T13:30", "competition": "Premier League", "home": "Brentford", "away": "Newcastle", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.46, "result": "won", "score": "1-4" },
+        { "event_at": "2026-12-19T13:30", "home": "Birmingham", "away": "West Ham", "market": "over_goals", "label": "+ de 1,5", "odds": 1.21, "result": "won", "score": "0-2" },
+        { "event_at": "2026-12-19T13:30", "home": "Swansea", "away": "Preston North End", "market": "over_goals", "label": "+ de 1,5", "odds": 1.14, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T13:30", "home": "Nyiregyhaza Spartacus FC", "away": "Vasas Budapest", "market": "over_goals", "label": "+ de 1,5", "odds": 1.14, "result": "won", "score": "0-2" }
+      ]
+    },
+    {
+      "ref": "6b267856d33232c731013892", "placed_at": "2026-12-19T13:28", "legs_count": 12, "odds": 22.01, "stake": 2.5, "status": "lost", "payout": 0,
+      "selections": [
+        { "event_at": "2026-12-19T13:30", "home": "Birmingham", "away": "West Ham", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.6, "result": "lost", "score": "0-2" },
+        { "event_at": "2026-12-19T13:30", "competition": "Premier League", "home": "Brentford", "away": "Newcastle", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.47, "result": "won", "score": "1-4" },
+        { "event_at": "2026-12-19T13:30", "home": "Swansea", "away": "Preston North End", "market": "dc_goals", "label": "Swansea / Nul & + de 1,5", "odds": 1.28, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T14:00", "competition": "La Liga", "home": "Séville", "away": "Racing Santander", "market": "over_goals", "label": "+ de 1,5", "odds": 1.09, "result": "won", "score": "4-0" },
+        { "event_at": "2026-12-19T14:00", "home": "Istanbul Basaksehir", "away": "BB Erzurumspor", "market": "dc_goals", "label": "Istanbul Basaksehir ou Nul + de 1,5 (MyCombi)", "odds": 1.28, "is_bet_builder": true, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T14:00", "home": "Hapoel Tel-Aviv", "away": "Hapoel Haifa", "market": "dc_goals", "label": "Hapoel Tel-Aviv ou Nul + de 1,5 (MyCombi)", "odds": 1.28, "is_bet_builder": true, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T15:30", "competition": "Bundesliga", "home": "Bayer Leverkusen", "away": "Eintracht Francfort", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.33, "result": "won", "score": "4-1" },
+        { "event_at": "2026-12-19T15:30", "competition": "Bundesliga", "home": "Elversberg", "away": "Hamburger SV", "market": "dc_goals", "label": "Elversberg ou Nul + de 1,5 (MyCombi)", "odds": 1.32, "is_bet_builder": true, "result": "won", "score": "1-1" },
+        { "event_at": "2026-12-19T16:00", "home": "Dundee United", "away": "Kilmarnock", "market": "btts", "label": "Les 2 équipes marquent : Oui", "odds": 1.41, "result": "lost", "score": "1-0" },
+        { "event_at": "2026-12-19T16:00", "home": "Hibernian", "away": "St Johnstone", "market": "over_goals", "label": "+ de 1,5", "odds": 1.16, "result": "won", "score": "2-2" },
+        { "event_at": "2026-12-19T16:00", "home": "Crusaders", "away": "Glentoran", "market": "over_goals", "label": "+ de 1,5", "odds": 1.15, "result": "won", "score": "2-0" },
+        { "event_at": "2026-12-19T17:00", "home": "Galatasaray", "away": "Alanyaspor", "market": "result_goals", "label": "Galatasaray + de 1,5 buts Galatasaray (MyCombi)", "odds": 1.24, "is_bet_builder": true, "result": "pending", "score": null }
+      ]
+    }
+  ]
+}
